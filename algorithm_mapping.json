@@ -1,0 +1,21 @@
+{
+    "algo3": "binary addition",
+    "algo4": "binary multiplication",
+    "algo5": "binary search",
+    "algo7": "bubble sort",
+    "algo8": "string comparison",
+    "algo9": "string concatenation",
+    "algo10": "decimal to binary",
+    "algo11": "decimal to hex",
+    "algo12": "decimal to octal",
+    "algo15": "fibonacci",
+    "algo18": "greatest common divisor",
+    "algo20": "insertion sort",
+    "algo22": "least common multiple",
+    "algo23": "linear search",
+    "algo24": "merge sort",
+    "algo30": "quick sort",
+    "algo31": "random",
+    "algo32": "reverse",
+    "algo34": "selection sort"
+}

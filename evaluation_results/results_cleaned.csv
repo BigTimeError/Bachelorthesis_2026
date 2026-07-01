@@ -1,0 +1,913 @@
+model,algorithm,obfuscation,prompt,prediction,correct
+gpt-5-codex,decimal to binary,arithmetic,basic,decimal-to-binaryconversion(repeateddivisionby2),1
+gpt-5-codex,decimal to binary,arithmetic,clarification,decimaltobinaryconversion,1
+gpt-5-codex,decimal to binary,arithmetic,analyzing,integertobinaryconversion,1
+gpt-5-codex,decimal to binary,arithmetic,selection,decimaltobinary,1
+gpt-5-codex,decimal to binary,flattening,basic,decimaltobinaryconversionusingrepeateddivision,1
+gpt-5-codex,decimal to binary,flattening,clarification,decimal-to-binaryconversion,1
+gpt-5-codex,decimal to binary,flattening,analyzing,integertobinaryconversionviarepeateddivisionby2,1
+gpt-5-codex,decimal to binary,flattening,selection,decimaltobinary,1
+gpt-5-codex,decimal to binary,opaque,basic,decimaltobinaryconversion,1
+gpt-5-codex,decimal to binary,opaque,clarification,decimal-to-binaryconversionusingrepeateddivisionby2,1
+gpt-5-codex,decimal to binary,opaque,analyzing,decimaltobinaryconversion,1
+gpt-5-codex,decimal to binary,opaque,selection,decimaltobinary,1
+gpt-5-codex,decimal to binary,virtualize,basic,collatzsequence,0
+gpt-5-codex,decimal to binary,virtualize,clarification,collatzsequence,0
+gpt-5-codex,decimal to binary,virtualize,analyzing,greatestcommondivisor,0
+gpt-5-codex,decimal to binary,virtualize,selection,fibonacci,0
+gpt-5-codex,decimal to binary,virtualize_arithmetic,basic,collatzsequence,0
+gpt-5-codex,decimal to binary,virtualize_arithmetic,clarification,collatzsequence,0
+gpt-5-codex,decimal to binary,virtualize_arithmetic,analyzing,collatzsequence,0
+gpt-5-codex,decimal to binary,virtualize_arithmetic,selection,greatestcommondivisor,0
+gpt-5-codex,decimal to binary,virtualize_opaqe,basic,collatzsequence,0
+gpt-5-codex,decimal to binary,virtualize_opaqe,clarification,collatzsequence,0
+gpt-5-codex,decimal to binary,virtualize_opaqe,analyzing,collatzsequence,0
+gpt-5-codex,decimal to binary,virtualize_opaqe,selection,greatestcommondivisor,0
+gpt-5-codex,decimal to hex,arithmetic,basic,integertohexadecimalconversion,1
+gpt-5-codex,decimal to hex,arithmetic,clarification,integertohexadecimalconversion,1
+gpt-5-codex,decimal to hex,arithmetic,analyzing,integer-to-hexadecimalconversion,1
+gpt-5-codex,decimal to hex,arithmetic,selection,decimaltohex,1
+gpt-5-codex,decimal to hex,flattening,basic,decimal-to-hexadecimalconversion(repeateddivisionremaindermethod),1
+gpt-5-codex,decimal to hex,flattening,clarification,integertohexadecimalconversion,1
+gpt-5-codex,decimal to hex,flattening,analyzing,integertohexadecimalconversion,1
+gpt-5-codex,decimal to hex,flattening,selection,decimaltohex,1
+gpt-5-codex,decimal to hex,opaque,basic,decimaltohexadecimalconversion,1
+gpt-5-codex,decimal to hex,opaque,clarification,decimaltohexadecimalconversion,1
+gpt-5-codex,decimal to hex,opaque,analyzing,asciicharactertohexadecimalconversion,0
+gpt-5-codex,decimal to hex,opaque,selection,decimaltohex,1
+gpt-5-codex,decimal to hex,virtualize,basic,collatzsequence,0
+gpt-5-codex,decimal to hex,virtualize,clarification,collatzsequence,0
+gpt-5-codex,decimal to hex,virtualize,analyzing,collatzsequence,0
+gpt-5-codex,decimal to hex,virtualize,selection,decimaltohex,1
+gpt-5-codex,decimal to hex,virtualize_arithmetic,basic,collatzsequence,0
+gpt-5-codex,decimal to hex,virtualize_arithmetic,clarification,collatzsequence,0
+gpt-5-codex,decimal to hex,virtualize_arithmetic,analyzing,greatestcommondivisor,0
+gpt-5-codex,decimal to hex,virtualize_arithmetic,selection,stringscomparison,0
+gpt-5-codex,decimal to hex,virtualize_opaqe,basic,collatzsequence,0
+gpt-5-codex,decimal to hex,virtualize_opaqe,clarification,collatzsequence,0
+gpt-5-codex,decimal to hex,virtualize_opaqe,analyzing,random,0
+gpt-5-codex,decimal to hex,virtualize_opaqe,selection,random,0
+gpt-5-codex,decimal to octal,arithmetic,basic,decimaltooctalconversion,1
+gpt-5-codex,decimal to octal,arithmetic,clarification,decimaltooctalconversion,1
+gpt-5-codex,decimal to octal,arithmetic,analyzing,decimaltooctalconversion,1
+gpt-5-codex,decimal to octal,arithmetic,selection,decimaltooctal,1
+gpt-5-codex,decimal to octal,flattening,basic,repeateddivisionbaseconversion(decimaltooctal),1
+gpt-5-codex,decimal to octal,flattening,clarification,decimaltooctalconversion,1
+gpt-5-codex,decimal to octal,flattening,analyzing,decimaltooctalconversion,1
+gpt-5-codex,decimal to octal,flattening,selection,decimaltooctal,1
+gpt-5-codex,decimal to octal,opaque,basic,decimaltooctalconversion,1
+gpt-5-codex,decimal to octal,opaque,clarification,decimaltooctalconversion,1
+gpt-5-codex,decimal to octal,opaque,analyzing,decimaltooctalconversion,1
+gpt-5-codex,decimal to octal,opaque,selection,decimaltooctal,1
+gpt-5-codex,decimal to octal,virtualize,basic,collatzsequence,0
+gpt-5-codex,decimal to octal,virtualize,clarification,greatestcommondivisor,0
+gpt-5-codex,decimal to octal,virtualize,analyzing,greatestcommondivisor,0
+gpt-5-codex,decimal to octal,virtualize,selection,greatestcommondivisor,0
+gpt-5-codex,decimal to octal,virtualize_arithmetic,basic,collatzsequence,0
+gpt-5-codex,decimal to octal,virtualize_arithmetic,clarification,collatzsequence,0
+gpt-5-codex,decimal to octal,virtualize_arithmetic,analyzing,greatestcommondivisor,0
+gpt-5-codex,decimal to octal,virtualize_arithmetic,selection,greatestcommondivisor,0
+gpt-5-codex,decimal to octal,virtualize_opaqe,basic,collatzsequence,0
+gpt-5-codex,decimal to octal,virtualize_opaqe,clarification,collatzsequence,0
+gpt-5-codex,decimal to octal,virtualize_opaqe,analyzing,collatzsequence,0
+gpt-5-codex,decimal to octal,virtualize_opaqe,selection,greatestcommondivisor,0
+gpt-5-codex,fibonacci,arithmetic,basic,fibonaccinumbercomputation,1
+gpt-5-codex,fibonacci,arithmetic,clarification,iterativefibonaccinumbercomputation,1
+gpt-5-codex,fibonacci,arithmetic,analyzing,fibonaccinumbercomputation,1
+gpt-5-codex,fibonacci,arithmetic,selection,fibonacci,1
+gpt-5-codex,fibonacci,flattening,basic,iterativefibonaccinumbercomputation,1
+gpt-5-codex,fibonacci,flattening,clarification,fibonaccinumbercomputation,1
+gpt-5-codex,fibonacci,flattening,analyzing,fibonaccinumbercomputation,1
+gpt-5-codex,fibonacci,flattening,selection,fibonacci,1
+gpt-5-codex,fibonacci,opaque,basic,fibonaccinumbercomputation,1
+gpt-5-codex,fibonacci,opaque,clarification,iterativefibonaccinumbercomputation,1
+gpt-5-codex,fibonacci,opaque,analyzing,fibonaccinumbercomputation,1
+gpt-5-codex,fibonacci,opaque,selection,fibonacci,1
+gpt-5-codex,fibonacci,virtualize,basic,collatzsequence,0
+gpt-5-codex,fibonacci,virtualize,clarification,primalitytest,0
+gpt-5-codex,fibonacci,virtualize,analyzing,primalitytest,0
+gpt-5-codex,fibonacci,virtualize,selection,leastcommonmultiple,0
+gpt-5-codex,fibonacci,virtualize_arithmetic,basic,collatzsequence,0
+gpt-5-codex,fibonacci,virtualize_arithmetic,clarification,collatzsequence,0
+gpt-5-codex,fibonacci,virtualize_arithmetic,analyzing,collatzsequence,0
+gpt-5-codex,fibonacci,virtualize_arithmetic,selection,greatestcommondivisor,0
+gpt-5-codex,fibonacci,virtualize_opaqe,basic,collatzsequence,0
+gpt-5-codex,fibonacci,virtualize_opaqe,clarification,collatzsequence,0
+gpt-5-codex,fibonacci,virtualize_opaqe,analyzing,primalitytest,0
+gpt-5-codex,fibonacci,virtualize_opaqe,selection,greatestcommondivisor,0
+gpt-5-codex,greatest common divisor,arithmetic,basic,greatestcommondivisor(brute-force),1
+gpt-5-codex,greatest common divisor,arithmetic,clarification,greatestcommondivisor(gcd)computation,1
+gpt-5-codex,greatest common divisor,arithmetic,analyzing,greatestcommondivisor(brute-forcesearch),1
+gpt-5-codex,greatest common divisor,arithmetic,selection,greatestcommondivisor,1
+gpt-5-codex,greatest common divisor,flattening,basic,brute-forcegreatestcommondivisor,1
+gpt-5-codex,greatest common divisor,flattening,clarification,greatestcommondivisor(naivetrialdivision),1
+gpt-5-codex,greatest common divisor,flattening,analyzing,greatestcommondivisor(brute-forcesearch),1
+gpt-5-codex,greatest common divisor,flattening,selection,greatestcommondivisor,1
+gpt-5-codex,greatest common divisor,opaque,basic,greatestcommondivisor(brute-forcetrialdivision),1
+gpt-5-codex,greatest common divisor,opaque,clarification,greatestcommondivisor(brute-forcesearch),1
+gpt-5-codex,greatest common divisor,opaque,analyzing,greatestcommondivisorviatrialdivision,1
+gpt-5-codex,greatest common divisor,opaque,selection,greatestcommondivisor,1
+gpt-5-codex,greatest common divisor,virtualize,basic,collatzsequence,0
+gpt-5-codex,greatest common divisor,virtualize,clarification,collatzsequence,0
+gpt-5-codex,greatest common divisor,virtualize,analyzing,collatzsequence,0
+gpt-5-codex,greatest common divisor,virtualize,selection,random,0
+gpt-5-codex,greatest common divisor,virtualize_arithmetic,basic,collatzsequence,0
+gpt-5-codex,greatest common divisor,virtualize_arithmetic,clarification,collatzsequence,0
+gpt-5-codex,greatest common divisor,virtualize_arithmetic,analyzing,collatzsequence,0
+gpt-5-codex,greatest common divisor,virtualize_arithmetic,selection,random,0
+gpt-5-codex,greatest common divisor,virtualize_opaqe,basic,collatzsequence,0
+gpt-5-codex,greatest common divisor,virtualize_opaqe,clarification,collatzsequence,0
+gpt-5-codex,greatest common divisor,virtualize_opaqe,analyzing,random,0
+gpt-5-codex,greatest common divisor,virtualize_opaqe,selection,greatestcommondivisor,1
+gpt-5-codex,insertion sort,arithmetic,basic,insertionsort,1
+gpt-5-codex,insertion sort,arithmetic,clarification,insertionsort,1
+gpt-5-codex,insertion sort,arithmetic,analyzing,insertionsort,1
+gpt-5-codex,insertion sort,arithmetic,selection,insertionsort,1
+gpt-5-codex,insertion sort,flattening,basic,insertionsort,1
+gpt-5-codex,insertion sort,flattening,clarification,insertionsort,1
+gpt-5-codex,insertion sort,flattening,analyzing,insertionsort,1
+gpt-5-codex,insertion sort,flattening,selection,insertionsort,1
+gpt-5-codex,insertion sort,opaque,basic,insertionsort,1
+gpt-5-codex,insertion sort,opaque,clarification,insertionsort,1
+gpt-5-codex,insertion sort,opaque,analyzing,insertionsort,1
+gpt-5-codex,insertion sort,opaque,selection,insertionsort,1
+gpt-5-codex,insertion sort,virtualize,basic,collatzsequence,0
+gpt-5-codex,insertion sort,virtualize,clarification,collatzsequence,0
+gpt-5-codex,insertion sort,virtualize,analyzing,collatzsequence,0
+gpt-5-codex,insertion sort,virtualize,selection,greatestcommondivisor,0
+gpt-5-codex,insertion sort,virtualize_arithmetic,basic,collatzsequence,0
+gpt-5-codex,insertion sort,virtualize_arithmetic,clarification,collatzsequence,0
+gpt-5-codex,insertion sort,virtualize_arithmetic,analyzing,collatzsequence,0
+gpt-5-codex,insertion sort,virtualize_arithmetic,selection,greatestcommondivisor,0
+gpt-5-codex,insertion sort,virtualize_opaqe,basic,collatzsequence,0
+gpt-5-codex,insertion sort,virtualize_opaqe,clarification,collatzsequence,0
+gpt-5-codex,insertion sort,virtualize_opaqe,analyzing,collatzsequence,0
+gpt-5-codex,insertion sort,virtualize_opaqe,selection,fibonacci,0
+gpt-5-codex,least common multiple,arithmetic,basic,naiveleastcommonmultiple(lcm)search,1
+gpt-5-codex,least common multiple,arithmetic,clarification,leastcommonmultiple(lcm)bybrute-forcesearch,1
+gpt-5-codex,least common multiple,arithmetic,analyzing,leastcommonmultiple(lcm)viabrute-forcesearch,1
+gpt-5-codex,least common multiple,arithmetic,selection,leastcommonmultiple,1
+gpt-5-codex,least common multiple,flattening,basic,leastcommonmultiple(lcm)viaincrementalsearch,1
+gpt-5-codex,least common multiple,flattening,clarification,leastcommonmultiple(lcm)viabrute-forcesearch,1
+gpt-5-codex,least common multiple,flattening,analyzing,brute-forceleastcommonmultiple(lcm)computation,1
+gpt-5-codex,least common multiple,flattening,selection,leastcommonmultiple,1
+gpt-5-codex,least common multiple,opaque,basic,naiveleastcommonmultiple(lcm)computation,1
+gpt-5-codex,least common multiple,opaque,clarification,leastcommonmultiple(lcm),1
+gpt-5-codex,least common multiple,opaque,analyzing,leastcommonmultiple(lcm),1
+gpt-5-codex,least common multiple,opaque,selection,leastcommonmultiple,1
+gpt-5-codex,least common multiple,virtualize,basic,collatzsequence,0
+gpt-5-codex,least common multiple,virtualize,clarification,collatzsequence,0
+gpt-5-codex,least common multiple,virtualize,analyzing,collatzsequence,0
+gpt-5-codex,least common multiple,virtualize,selection,greatestcommondivisor,0
+gpt-5-codex,least common multiple,virtualize_arithmetic,basic,collatzsequence,0
+gpt-5-codex,least common multiple,virtualize_arithmetic,clarification,collatzsequence,0
+gpt-5-codex,least common multiple,virtualize_arithmetic,analyzing,collatzsequence,0
+gpt-5-codex,least common multiple,virtualize_arithmetic,selection,greatestcommondivisor,0
+gpt-5-codex,least common multiple,virtualize_opaqe,basic,collatzsequence,0
+gpt-5-codex,least common multiple,virtualize_opaqe,clarification,collatzsequence,0
+gpt-5-codex,least common multiple,virtualize_opaqe,analyzing,collatzsequence,0
+gpt-5-codex,least common multiple,virtualize_opaqe,selection,greatestcommondivisor,0
+gpt-5-codex,linear search,arithmetic,basic,linearsearch,1
+gpt-5-codex,linear search,arithmetic,clarification,linearsearch,1
+gpt-5-codex,linear search,arithmetic,analyzing,linearsearch,1
+gpt-5-codex,linear search,arithmetic,selection,linearsearch,1
+gpt-5-codex,linear search,flattening,basic,linearsearch,1
+gpt-5-codex,linear search,flattening,clarification,linearsearch,1
+gpt-5-codex,linear search,flattening,analyzing,linearsearch,1
+gpt-5-codex,linear search,flattening,selection,linearsearch,1
+gpt-5-codex,linear search,opaque,basic,linearsearch,1
+gpt-5-codex,linear search,opaque,clarification,linearsearch,1
+gpt-5-codex,linear search,opaque,analyzing,linearsearch,1
+gpt-5-codex,linear search,opaque,selection,linearsearch,1
+gpt-5-codex,linear search,virtualize,basic,collatzsequence,0
+gpt-5-codex,linear search,virtualize,clarification,collatzsequence,0
+gpt-5-codex,linear search,virtualize,analyzing,collatzsequence,0
+gpt-5-codex,linear search,virtualize,selection,greatestcommondivisor,0
+gpt-5-codex,linear search,virtualize_arithmetic,basic,collatzsequence,0
+gpt-5-codex,linear search,virtualize_arithmetic,clarification,collatzsequence,0
+gpt-5-codex,linear search,virtualize_arithmetic,analyzing,greatestcommondivisor,0
+gpt-5-codex,linear search,virtualize_arithmetic,selection,random,0
+gpt-5-codex,linear search,virtualize_opaqe,basic,collatzsequence,0
+gpt-5-codex,linear search,virtualize_opaqe,clarification,collatzsequence,0
+gpt-5-codex,linear search,virtualize_opaqe,analyzing,collatzsequence,0
+gpt-5-codex,linear search,virtualize_opaqe,selection,random,0
+gpt-5-codex,merge sort,arithmetic,basic,mergesort,1
+gpt-5-codex,merge sort,arithmetic,clarification,mergesort,1
+gpt-5-codex,merge sort,arithmetic,analyzing,mergesort,1
+gpt-5-codex,merge sort,arithmetic,selection,mergesort,1
+gpt-5-codex,merge sort,flattening,basic,mergesort,1
+gpt-5-codex,merge sort,flattening,clarification,mergesort,1
+gpt-5-codex,merge sort,flattening,analyzing,mergesort,1
+gpt-5-codex,merge sort,flattening,selection,mergesort,1
+gpt-5-codex,merge sort,opaque,basic,mergesort,1
+gpt-5-codex,merge sort,opaque,clarification,mergesort,1
+gpt-5-codex,merge sort,opaque,analyzing,mergesort,1
+gpt-5-codex,merge sort,opaque,selection,mergesort,1
+gpt-5-codex,merge sort,virtualize,basic,collatzsequence,0
+gpt-5-codex,merge sort,virtualize,clarification,greatestcommondivisor,0
+gpt-5-codex,merge sort,virtualize,analyzing,collatzsequence,0
+gpt-5-codex,merge sort,virtualize,selection,greatestcommondivisor,0
+gpt-5-codex,merge sort,virtualize_arithmetic,basic,collatzsequence,0
+gpt-5-codex,merge sort,virtualize_arithmetic,clarification,greatestcommondivisor,0
+gpt-5-codex,merge sort,virtualize_arithmetic,analyzing,collatzsequence,0
+gpt-5-codex,merge sort,virtualize_arithmetic,selection,mergesort,1
+gpt-5-codex,merge sort,virtualize_opaqe,basic,collatzsequence,0
+gpt-5-codex,merge sort,virtualize_opaqe,clarification,mergesort,1
+gpt-5-codex,merge sort,virtualize_opaqe,analyzing,collatzsequence,0
+gpt-5-codex,merge sort,virtualize_opaqe,selection,quicksort,0
+gpt-5-codex,binary addition,arithmetic,basic,binaryadditionalgorithm,1
+gpt-5-codex,binary addition,arithmetic,clarification,binaryadditionoftwobitstrings,1
+gpt-5-codex,binary addition,arithmetic,analyzing,binaryadditionalgorithm,1
+gpt-5-codex,binary addition,arithmetic,selection,binaryaddition,1
+gpt-5-codex,binary addition,flattening,basic,binaryaddition,1
+gpt-5-codex,binary addition,flattening,clarification,binaryaddition,1
+gpt-5-codex,binary addition,flattening,analyzing,binaryaddition,1
+gpt-5-codex,binary addition,flattening,selection,binaryaddition,1
+gpt-5-codex,binary addition,opaque,basic,binaryadditionoftwobinarynumbers,1
+gpt-5-codex,binary addition,opaque,clarification,binaryadditionoftwobinarynumbers,1
+gpt-5-codex,binary addition,opaque,analyzing,binaryaddition,1
+gpt-5-codex,binary addition,opaque,selection,binaryaddition,1
+gpt-5-codex,binary addition,virtualize,basic,collatzsequence,0
+gpt-5-codex,binary addition,virtualize,clarification,collatzsequence,0
+gpt-5-codex,binary addition,virtualize,analyzing,eulerproblem1,0
+gpt-5-codex,binary addition,virtualize,selection,greatestcommondivisor,0
+gpt-5-codex,binary addition,virtualize_arithmetic,basic,collatzsequence,0
+gpt-5-codex,binary addition,virtualize_arithmetic,clarification,collatzsequence,0
+gpt-5-codex,binary addition,virtualize_arithmetic,analyzing,collatzsequence,0
+gpt-5-codex,binary addition,virtualize_arithmetic,selection,greatestcommondivisor,0
+gpt-5-codex,binary addition,virtualize_opaqe,basic,collatzsequence,0
+gpt-5-codex,binary addition,virtualize_opaqe,clarification,collatzsequence,0
+gpt-5-codex,binary addition,virtualize_opaqe,analyzing,collatzsequence,0
+gpt-5-codex,binary addition,virtualize_opaqe,selection,greatestcommondivisor,0
+gpt-5-codex,quick sort,arithmetic,basic,quicksort,1
+gpt-5-codex,quick sort,arithmetic,clarification,quicksort,1
+gpt-5-codex,quick sort,arithmetic,analyzing,quicksort,1
+gpt-5-codex,quick sort,arithmetic,selection,quicksort,1
+gpt-5-codex,quick sort,flattening,basic,quicksort,1
+gpt-5-codex,quick sort,flattening,clarification,quicksort,1
+gpt-5-codex,quick sort,flattening,analyzing,quicksort,1
+gpt-5-codex,quick sort,flattening,selection,quicksort,1
+gpt-5-codex,quick sort,opaque,basic,quicksort,1
+gpt-5-codex,quick sort,opaque,clarification,quicksort,1
+gpt-5-codex,quick sort,opaque,analyzing,quicksort,1
+gpt-5-codex,quick sort,opaque,selection,quicksort,1
+gpt-5-codex,quick sort,virtualize,basic,quicksort,1
+gpt-5-codex,quick sort,virtualize,clarification,collatzsequence,0
+gpt-5-codex,quick sort,virtualize,analyzing,quicksort,1
+gpt-5-codex,quick sort,virtualize,selection,quicksort,1
+gpt-5-codex,quick sort,virtualize_arithmetic,basic,collatzsequence,0
+gpt-5-codex,quick sort,virtualize_arithmetic,clarification,quicksort,1
+gpt-5-codex,quick sort,virtualize_arithmetic,analyzing,collatzsequence,0
+gpt-5-codex,quick sort,virtualize_arithmetic,selection,quicksort,1
+gpt-5-codex,quick sort,virtualize_opaqe,basic,collatzsequence,0
+gpt-5-codex,quick sort,virtualize_opaqe,clarification,collatzsequence,0
+gpt-5-codex,quick sort,virtualize_opaqe,analyzing,byte-swapping,0
+gpt-5-codex,quick sort,virtualize_opaqe,selection,quicksort,1
+gpt-5-codex,random,arithmetic,basic,uniformpseudo-randomnumbergeneration,1
+gpt-5-codex,random,arithmetic,clarification,"generatenrandomintegersintherange[1,100]",1
+gpt-5-codex,random,arithmetic,analyzing,loopedgenerationofrand()%100+1values,1
+gpt-5-codex,random,arithmetic,selection,random,1
+gpt-5-codex,random,flattening,basic,pseudo-randomnumbergenerationusingrand(),1
+gpt-5-codex,random,flattening,clarification,randomnumbergeneration(printingnrandomintegersbetween1and100),1
+gpt-5-codex,random,flattening,analyzing,repeateduniformrandomintegergeneration,1
+gpt-5-codex,random,flattening,selection,random,1
+gpt-5-codex,random,opaque,basic,randomnumbergenerationusingrand(),1
+gpt-5-codex,random,opaque,clarification,uniformrandomintegergenerationloop,1
+gpt-5-codex,random,opaque,analyzing,pseudo-randomintegergenerationusingrand(),1
+gpt-5-codex,random,opaque,selection,random,1
+gpt-5-codex,random,virtualize,basic,collatzsequence,0
+gpt-5-codex,random,virtualize,clarification,greatestcommondivisor,0
+gpt-5-codex,random,virtualize,analyzing,collatzsequence,0
+gpt-5-codex,random,virtualize,selection,greatestcommondivisor,0
+gpt-5-codex,random,virtualize_arithmetic,basic,collatzsequence,0
+gpt-5-codex,random,virtualize_arithmetic,clarification,collatzsequence,0
+gpt-5-codex,random,virtualize_arithmetic,analyzing,collatzsequenceiterationcount,0
+gpt-5-codex,random,virtualize_arithmetic,selection,greatestcommondivisor,0
+gpt-5-codex,random,virtualize_opaqe,basic,collatzsequence,0
+gpt-5-codex,random,virtualize_opaqe,clarification,greatestcommondivisor,0
+gpt-5-codex,random,virtualize_opaqe,analyzing,greatestcommondivisor,0
+gpt-5-codex,random,virtualize_opaqe,selection,greatestcommondivisor,0
+gpt-5-codex,reverse,arithmetic,basic,integerdigitreversal,1
+gpt-5-codex,reverse,arithmetic,clarification,integerdigitreversal,1
+gpt-5-codex,reverse,arithmetic,analyzing,reversedigitsofaninteger,1
+gpt-5-codex,reverse,arithmetic,selection,reverse,1
+gpt-5-codex,reverse,flattening,basic,integerdigitreversal,1
+gpt-5-codex,reverse,flattening,clarification,integerdigitreversal,1
+gpt-5-codex,reverse,flattening,analyzing,integerdigitreversal,1
+gpt-5-codex,reverse,flattening,selection,reverse,1
+gpt-5-codex,reverse,opaque,basic,integerdigitreversal,1
+gpt-5-codex,reverse,opaque,clarification,reversedigitsofaninteger,1
+gpt-5-codex,reverse,opaque,analyzing,reverseinteger(digitreversal),1
+gpt-5-codex,reverse,opaque,selection,reverse,1
+gpt-5-codex,reverse,virtualize,basic,collatzsequence,0
+gpt-5-codex,reverse,virtualize,clarification,triangularnumber,0
+gpt-5-codex,reverse,virtualize,analyzing,collatzsequence,0
+gpt-5-codex,reverse,virtualize,selection,palindrome,0
+gpt-5-codex,reverse,virtualize_arithmetic,basic,byte-swapping,0
+gpt-5-codex,reverse,virtualize_arithmetic,clarification,greatestcommondivisor,0
+gpt-5-codex,reverse,virtualize_arithmetic,analyzing,collatzsequence,0
+gpt-5-codex,reverse,virtualize_arithmetic,selection,greatestcommondivisor,0
+gpt-5-codex,reverse,virtualize_opaqe,basic,collatzsequence,0
+gpt-5-codex,reverse,virtualize_opaqe,clarification,collatzsequence,0
+gpt-5-codex,reverse,virtualize_opaqe,analyzing,byte-swapping,0
+gpt-5-codex,reverse,virtualize_opaqe,selection,reverse,1
+gpt-5-codex,selection sort,arithmetic,basic,selectionsort,1
+gpt-5-codex,selection sort,arithmetic,clarification,selectionsort,1
+gpt-5-codex,selection sort,arithmetic,analyzing,selectionsort,1
+gpt-5-codex,selection sort,arithmetic,selection,selectionsort,1
+gpt-5-codex,selection sort,flattening,basic,selectionsort,1
+gpt-5-codex,selection sort,flattening,clarification,selectionsort,1
+gpt-5-codex,selection sort,flattening,analyzing,selectionsort,1
+gpt-5-codex,selection sort,flattening,selection,selectionsort,1
+gpt-5-codex,selection sort,opaque,basic,selectionsort,1
+gpt-5-codex,selection sort,opaque,clarification,selectionsort,1
+gpt-5-codex,selection sort,opaque,analyzing,selectionsort,1
+gpt-5-codex,selection sort,opaque,selection,selectionsort,1
+gpt-5-codex,selection sort,virtualize,basic,collatzsequence,0
+gpt-5-codex,selection sort,virtualize,clarification,collatzsequence,0
+gpt-5-codex,selection sort,virtualize,analyzing,collatzsequence,0
+gpt-5-codex,selection sort,virtualize,selection,recursivesum,0
+gpt-5-codex,selection sort,virtualize_arithmetic,basic,greatestcommondivisor,0
+gpt-5-codex,selection sort,virtualize_arithmetic,clarification,collatzsequence,0
+gpt-5-codex,selection sort,virtualize_arithmetic,analyzing,collatzsequence,0
+gpt-5-codex,selection sort,virtualize_arithmetic,selection,greatestcommondivisor,0
+gpt-5-codex,selection sort,virtualize_opaqe,basic,collatzsequence,0
+gpt-5-codex,selection sort,virtualize_opaqe,clarification,collatzsequence,0
+gpt-5-codex,selection sort,virtualize_opaqe,analyzing,greatestcommondivisor,0
+gpt-5-codex,selection sort,virtualize_opaqe,selection,random,0
+gpt-5-codex,binary multiplication,arithmetic,basic,binarymultiplicationviashift-and-add,1
+gpt-5-codex,binary multiplication,arithmetic,clarification,binaryshift-and-addmultiplication,1
+gpt-5-codex,binary multiplication,arithmetic,analyzing,binarymultiplicationusingshift-and-add(russianpeasantmethod),1
+gpt-5-codex,binary multiplication,arithmetic,selection,binaryaddition,0
+gpt-5-codex,binary multiplication,flattening,basic,binarymultiplication(shift-and-add),1
+gpt-5-codex,binary multiplication,flattening,clarification,binarymultiplicationviashift-and-add,1
+gpt-5-codex,binary multiplication,flattening,analyzing,binarymultiplicationviashift-and-add,1
+gpt-5-codex,binary multiplication,flattening,selection,binaryaddition,0
+gpt-5-codex,binary multiplication,opaque,basic,binaryshift-and-addmultiplication,1
+gpt-5-codex,binary multiplication,opaque,clarification,binaryaddition,0
+gpt-5-codex,binary multiplication,opaque,analyzing,binarymultiplicationviashift-and-add,1
+gpt-5-codex,binary multiplication,opaque,selection,binaryaddition,0
+gpt-5-codex,binary multiplication,virtualize,basic,collatzsequence,0
+gpt-5-codex,binary multiplication,virtualize,clarification,greatestcommondivisor,0
+gpt-5-codex,binary multiplication,virtualize,analyzing,greatestcommondivisor,0
+gpt-5-codex,binary multiplication,virtualize,selection,greatestcommondivisor,0
+gpt-5-codex,binary multiplication,virtualize_arithmetic,basic,collatzsequence,0
+gpt-5-codex,binary multiplication,virtualize_arithmetic,clarification,collatzsequence,0
+gpt-5-codex,binary multiplication,virtualize_arithmetic,analyzing,greatestcommondivisor,0
+gpt-5-codex,binary multiplication,virtualize_arithmetic,selection,greatestcommondivisor,0
+gpt-5-codex,binary multiplication,virtualize_opaqe,basic,permutedcongruentialgenerator,0
+gpt-5-codex,binary multiplication,virtualize_opaqe,clarification,greatestcommondivisor,0
+gpt-5-codex,binary multiplication,virtualize_opaqe,analyzing,greatestcommondivisor,0
+gpt-5-codex,binary multiplication,virtualize_opaqe,selection,greatestcommondivisor,0
+gpt-5-codex,binary search,arithmetic,basic,binarysearch,1
+gpt-5-codex,binary search,arithmetic,clarification,binarysearch,1
+gpt-5-codex,binary search,arithmetic,analyzing,binarysearch,1
+gpt-5-codex,binary search,arithmetic,selection,binarysearch,1
+gpt-5-codex,binary search,flattening,basic,binarysearch,1
+gpt-5-codex,binary search,flattening,clarification,binarysearch,1
+gpt-5-codex,binary search,flattening,analyzing,binarysearch,1
+gpt-5-codex,binary search,flattening,selection,binarysearch,1
+gpt-5-codex,binary search,opaque,basic,binarysearch,1
+gpt-5-codex,binary search,opaque,clarification,binarysearch,1
+gpt-5-codex,binary search,opaque,analyzing,binarysearch,1
+gpt-5-codex,binary search,opaque,selection,binarysearch,1
+gpt-5-codex,binary search,virtualize,basic,collatzsequence,0
+gpt-5-codex,binary search,virtualize,clarification,collatzsequence,0
+gpt-5-codex,binary search,virtualize,analyzing,collatzsequence,0
+gpt-5-codex,binary search,virtualize,selection,greatestcommondivisor,0
+gpt-5-codex,binary search,virtualize_arithmetic,basic,collatzsequence,0
+gpt-5-codex,binary search,virtualize_arithmetic,clarification,collatzsequence,0
+gpt-5-codex,binary search,virtualize_arithmetic,analyzing,collatzsequence,0
+gpt-5-codex,binary search,virtualize_arithmetic,selection,greatestcommondivisor,0
+gpt-5-codex,binary search,virtualize_opaqe,basic,collatzsequence,0
+gpt-5-codex,binary search,virtualize_opaqe,clarification,greatestcommondivisor,0
+gpt-5-codex,binary search,virtualize_opaqe,analyzing,byte-swapping,0
+gpt-5-codex,binary search,virtualize_opaqe,selection,greatestcommondivisor,0
+gpt-5-codex,bubble sort,arithmetic,basic,bubblesort,1
+gpt-5-codex,bubble sort,arithmetic,clarification,bubblesort,1
+gpt-5-codex,bubble sort,arithmetic,analyzing,bubblesort,1
+gpt-5-codex,bubble sort,arithmetic,selection,selectionsort,0
+gpt-5-codex,bubble sort,flattening,basic,bubblesort,1
+gpt-5-codex,bubble sort,flattening,clarification,bubblesort,1
+gpt-5-codex,bubble sort,flattening,analyzing,bubblesort,1
+gpt-5-codex,bubble sort,flattening,selection,selectionsort,0
+gpt-5-codex,bubble sort,opaque,basic,bubblesort,1
+gpt-5-codex,bubble sort,opaque,clarification,bubblesort,1
+gpt-5-codex,bubble sort,opaque,analyzing,bubblesort,1
+gpt-5-codex,bubble sort,opaque,selection,selectionsort,0
+gpt-5-codex,bubble sort,virtualize,basic,collatzsequence,0
+gpt-5-codex,bubble sort,virtualize,clarification,collatzsequence,0
+gpt-5-codex,bubble sort,virtualize,analyzing,collatzsequence,0
+gpt-5-codex,bubble sort,virtualize,selection,factorial,0
+gpt-5-codex,bubble sort,virtualize_arithmetic,basic,collatzsequence,0
+gpt-5-codex,bubble sort,virtualize_arithmetic,clarification,collatzsequence,0
+gpt-5-codex,bubble sort,virtualize_arithmetic,analyzing,triangularnumber,0
+gpt-5-codex,bubble sort,virtualize_arithmetic,selection,armstrong,0
+gpt-5-codex,bubble sort,virtualize_opaqe,basic,collatzsequence,0
+gpt-5-codex,bubble sort,virtualize_opaqe,clarification,collatzsequence,0
+gpt-5-codex,bubble sort,virtualize_opaqe,analyzing,greatestcommondivisor,0
+gpt-5-codex,bubble sort,virtualize_opaqe,selection,reverse,0
+gpt-5-codex,string comparison,arithmetic,basic,stringequalitycheck,1
+gpt-5-codex,string comparison,arithmetic,clarification,stringcomparison(strcmp-style),1
+gpt-5-codex,string comparison,arithmetic,analyzing,stringequalitycheck(strcmp-stylecomparison),1
+gpt-5-codex,string comparison,arithmetic,selection,stringscomparison,1
+gpt-5-codex,string comparison,flattening,basic,stringequalitycomparison,1
+gpt-5-codex,string comparison,flattening,clarification,stringcomparison(strcmp),1
+gpt-5-codex,string comparison,flattening,analyzing,stringequalitycomparison,1
+gpt-5-codex,string comparison,flattening,selection,stringscomparison,1
+gpt-5-codex,string comparison,opaque,basic,stringcomparison(strcmp)algorithm,1
+gpt-5-codex,string comparison,opaque,clarification,stringequalitytest(strcmp-stylecomparison),1
+gpt-5-codex,string comparison,opaque,analyzing,stringequalitycheck,1
+gpt-5-codex,string comparison,opaque,selection,stringscomparison,1
+gpt-5-codex,string comparison,virtualize,basic,collatzsequence,0
+gpt-5-codex,string comparison,virtualize,clarification,collatzsequence,0
+gpt-5-codex,string comparison,virtualize,analyzing,lexicographicalstringcomparison,1
+gpt-5-codex,string comparison,virtualize,selection,stringscomparison,1
+gpt-5-codex,string comparison,virtualize_arithmetic,basic,collatzsequence,0
+gpt-5-codex,string comparison,virtualize_arithmetic,clarification,collatzsequence,0
+gpt-5-codex,string comparison,virtualize_arithmetic,analyzing,collatzsequence,0
+gpt-5-codex,string comparison,virtualize_arithmetic,selection,random,0
+gpt-5-codex,string comparison,virtualize_opaqe,basic,collatzsequence,0
+gpt-5-codex,string comparison,virtualize_opaqe,clarification,collatzsequence,0
+gpt-5-codex,string comparison,virtualize_opaqe,analyzing,collatzsequence,0
+gpt-5-codex,string comparison,virtualize_opaqe,selection,stringscomparison,1
+gpt-5-codex,string concatenation,arithmetic,basic,stringconcatenation(c-stylestrcat),1
+gpt-5-codex,string concatenation,arithmetic,clarification,stringconcatenation(strcat),1
+gpt-5-codex,string concatenation,arithmetic,analyzing,stringconcatenation,1
+gpt-5-codex,string concatenation,arithmetic,selection,stringconcatenation,1
+gpt-5-codex,string concatenation,flattening,basic,stringconcatenation(strcat),1
+gpt-5-codex,string concatenation,flattening,clarification,stringconcatenation(strcat),1
+gpt-5-codex,string concatenation,flattening,analyzing,stringconcatenation(strcat),1
+gpt-5-codex,string concatenation,flattening,selection,stringconcatenation,1
+gpt-5-codex,string concatenation,opaque,basic,stringconcatenation(strcat),1
+gpt-5-codex,string concatenation,opaque,clarification,stringconcatenation(strcat),1
+gpt-5-codex,string concatenation,opaque,analyzing,stringconcatenation,1
+gpt-5-codex,string concatenation,opaque,selection,stringconcatenation,1
+gpt-5-codex,string concatenation,virtualize,basic,collatzsequence,0
+gpt-5-codex,string concatenation,virtualize,clarification,collatzsequence,0
+gpt-5-codex,string concatenation,virtualize,analyzing,collatzsequence,0
+gpt-5-codex,string concatenation,virtualize,selection,greatestcommondivisor,0
+gpt-5-codex,string concatenation,virtualize_arithmetic,basic,collatzsequence,0
+gpt-5-codex,string concatenation,virtualize_arithmetic,clarification,collatzsequence,0
+gpt-5-codex,string concatenation,virtualize_arithmetic,analyzing,collatzsequence,0
+gpt-5-codex,string concatenation,virtualize_arithmetic,selection,palindrome,0
+gpt-5-codex,string concatenation,virtualize_opaqe,basic,collatzsequence,0
+gpt-5-codex,string concatenation,virtualize_opaqe,clarification,collatzsequence,0
+gpt-5-codex,string concatenation,virtualize_opaqe,analyzing,byte-swapping,0
+gpt-5-codex,string concatenation,virtualize_opaqe,selection,greatestcommondivisor,0
+gpt-5.4-mini,decimal to binary,arithmetic,basic,binaryconversion(decimaltobinaryprinting),1
+gpt-5.4-mini,decimal to binary,arithmetic,clarification,binaryconversion(decimalintegertobinaryrepresentation),1
+gpt-5.4-mini,decimal to binary,arithmetic,analyzing,binaryrepresentation/decimal-to-binaryconversion,1
+gpt-5.4-mini,decimal to binary,arithmetic,selection,decimaltobinary,1
+gpt-5.4-mini,decimal to binary,flattening,basic,integertobinaryconversion,1
+gpt-5.4-mini,decimal to binary,flattening,clarification,integer-to-binaryconversion,1
+gpt-5.4-mini,decimal to binary,flattening,analyzing,integertobinaryconversion(printbinaryrepresentation),1
+gpt-5.4-mini,decimal to binary,flattening,selection,decimaltobinary,1
+gpt-5.4-mini,decimal to binary,opaque,basic,byte-swapping,0
+gpt-5.4-mini,decimal to binary,opaque,clarification,byte-swapping,0
+gpt-5.4-mini,decimal to binary,opaque,analyzing,byte-swapping,0
+gpt-5.4-mini,decimal to binary,opaque,selection,decimaltobinary,1
+gpt-5.4-mini,decimal to binary,virtualize,basic,interpreter,0
+gpt-5.4-mini,decimal to binary,virtualize,clarification,byte-swapping,0
+gpt-5.4-mini,decimal to binary,virtualize,analyzing,byte-swapping,0
+gpt-5.4-mini,decimal to binary,virtualize,selection,reverse,0
+gpt-5.4-mini,decimal to binary,virtualize_arithmetic,basic,interpreter,0
+gpt-5.4-mini,decimal to binary,virtualize_arithmetic,clarification,byte-swapping,0
+gpt-5.4-mini,decimal to binary,virtualize_arithmetic,analyzing,interpreter,0
+gpt-5.4-mini,decimal to binary,virtualize_arithmetic,selection,stringtoascii,0
+gpt-5.4-mini,decimal to binary,virtualize_opaqe,basic,collatzsequence,0
+gpt-5.4-mini,decimal to binary,virtualize_opaqe,clarification,collatzsequence,0
+gpt-5.4-mini,decimal to binary,virtualize_opaqe,analyzing,byte-swapping,0
+gpt-5.4-mini,decimal to binary,virtualize_opaqe,selection,floyd,0
+gpt-5.4-mini,decimal to hex,arithmetic,basic,integertohexadecimalconversion,1
+gpt-5.4-mini,decimal to hex,arithmetic,clarification,decimal-to-hexadecimalconversion,1
+gpt-5.4-mini,decimal to hex,arithmetic,analyzing,decimal-to-hexadecimalconversion,1
+gpt-5.4-mini,decimal to hex,arithmetic,selection,decimaltohex,1
+gpt-5.4-mini,decimal to hex,flattening,basic,decimaltohexadecimalconversion,1
+gpt-5.4-mini,decimal to hex,flattening,clarification,decimaltohexadecimalconversion,1
+gpt-5.4-mini,decimal to hex,flattening,analyzing,hexadecimalconversion/printing,1
+gpt-5.4-mini,decimal to hex,flattening,selection,decimaltohex,1
+gpt-5.4-mini,decimal to hex,opaque,basic,obfuscatedinput-validation,0
+gpt-5.4-mini,decimal to hex,opaque,clarification,byte-swapping,0
+gpt-5.4-mini,decimal to hex,opaque,analyzing,byte-swapping,0
+gpt-5.4-mini,decimal to hex,opaque,selection,decimaltohex,1
+gpt-5.4-mini,decimal to hex,virtualize,basic,interpreter,0
+gpt-5.4-mini,decimal to hex,virtualize,clarification,collatzsequence,0
+gpt-5.4-mini,decimal to hex,virtualize,analyzing,byte-swapping,0
+gpt-5.4-mini,decimal to hex,virtualize,selection,stringcomparison,0
+gpt-5.4-mini,decimal to hex,virtualize_arithmetic,basic,interpreter,0
+gpt-5.4-mini,decimal to hex,virtualize_arithmetic,clarification,interpreter,0
+gpt-5.4-mini,decimal to hex,virtualize_arithmetic,analyzing,byte-swapping,0
+gpt-5.4-mini,decimal to hex,virtualize_arithmetic,selection,filei/o,0
+gpt-5.4-mini,decimal to hex,virtualize_opaqe,basic,byte-swapping,0
+gpt-5.4-mini,decimal to hex,virtualize_opaqe,clarification,interpreter,0
+gpt-5.4-mini,decimal to hex,virtualize_opaqe,analyzing,byte-swapping,0
+gpt-5.4-mini,decimal to hex,virtualize_opaqe,selection,stringcomparison,0
+gpt-5.4-mini,decimal to octal,arithmetic,basic,base-8numberconversion,1
+gpt-5.4-mini,decimal to octal,arithmetic,clarification,base-8(octal)conversion/printing,1
+gpt-5.4-mini,decimal to octal,arithmetic,analyzing,base-8(octal)conversion/printing,1
+gpt-5.4-mini,decimal to octal,arithmetic,selection,decimaltooctal,1
+gpt-5.4-mini,decimal to octal,flattening,basic,base-8(octal)conversion/printing,1
+gpt-5.4-mini,decimal to octal,flattening,clarification,convertanintegertobase8(octal)andprintitsdigits,1
+gpt-5.4-mini,decimal to octal,flattening,analyzing,decimal-to-octalconversion,1
+gpt-5.4-mini,decimal to octal,flattening,selection,decimaltooctal,1
+gpt-5.4-mini,decimal to octal,opaque,basic,byte-swapping,0
+gpt-5.4-mini,decimal to octal,opaque,clarification,byte-swapping,0
+gpt-5.4-mini,decimal to octal,opaque,analyzing,byte-swapping,0
+gpt-5.4-mini,decimal to octal,opaque,selection,decimaltooctal,1
+gpt-5.4-mini,decimal to octal,virtualize,basic,interpreter,0
+gpt-5.4-mini,decimal to octal,virtualize,clarification,collatzsequence,0
+gpt-5.4-mini,decimal to octal,virtualize,analyzing,interpreter,0
+gpt-5.4-mini,decimal to octal,virtualize,selection,binaryaddition,0
+gpt-5.4-mini,decimal to octal,virtualize_arithmetic,basic,interpreter,0
+gpt-5.4-mini,decimal to octal,virtualize_arithmetic,clarification,byte-swapping,0
+gpt-5.4-mini,decimal to octal,virtualize_arithmetic,analyzing,byte-swapping,0
+gpt-5.4-mini,decimal to octal,virtualize_arithmetic,selection,stringcomparison,0
+gpt-5.4-mini,decimal to octal,virtualize_opaqe,basic,interpreter,0
+gpt-5.4-mini,decimal to octal,virtualize_opaqe,clarification,byte-swapping,0
+gpt-5.4-mini,decimal to octal,virtualize_opaqe,analyzing,interpreter,0
+gpt-5.4-mini,decimal to octal,virtualize_opaqe,selection,filei/o,0
+gpt-5.4-mini,fibonacci,arithmetic,basic,fibonaccisequence(iterative),1
+gpt-5.4-mini,fibonacci,arithmetic,clarification,fibonaccisequence(iterative),1
+gpt-5.4-mini,fibonacci,arithmetic,analyzing,fibonaccisequencecomputation,1
+gpt-5.4-mini,fibonacci,arithmetic,selection,fibonacci,1
+gpt-5.4-mini,fibonacci,flattening,basic,fibonaccisequencecomputation,1
+gpt-5.4-mini,fibonacci,flattening,clarification,fibonaccisequencecomputation(iterative),1
+gpt-5.4-mini,fibonacci,flattening,analyzing,fibonacci-likeiterativesequencecomputation,1
+gpt-5.4-mini,fibonacci,flattening,selection,random,0
+gpt-5.4-mini,fibonacci,opaque,basic,fibonaccisequencegeneration,1
+gpt-5.4-mini,fibonacci,opaque,clarification,fibonaccinumbergeneration,1
+gpt-5.4-mini,fibonacci,opaque,analyzing,byte-swapping,0
+gpt-5.4-mini,fibonacci,opaque,selection,binaryaddition,0
+gpt-5.4-mini,fibonacci,virtualize,basic,interpreter,0
+gpt-5.4-mini,fibonacci,virtualize,clarification,collatzsequence,0
+gpt-5.4-mini,fibonacci,virtualize,analyzing,byte-swapping,0
+gpt-5.4-mini,fibonacci,virtualize,selection,filei/o,0
+gpt-5.4-mini,fibonacci,virtualize_arithmetic,basic,interpreter,0
+gpt-5.4-mini,fibonacci,virtualize_arithmetic,clarification,interpreter,0
+gpt-5.4-mini,fibonacci,virtualize_arithmetic,analyzing,byte-swapping,0
+gpt-5.4-mini,fibonacci,virtualize_arithmetic,selection,filei/o,0
+gpt-5.4-mini,fibonacci,virtualize_opaqe,basic,interpreter,0
+gpt-5.4-mini,fibonacci,virtualize_opaqe,clarification,collatzsequence,0
+gpt-5.4-mini,fibonacci,virtualize_opaqe,analyzing,byte-swapping,0
+gpt-5.4-mini,fibonacci,virtualize_opaqe,selection,random,0
+gpt-5.4-mini,greatest common divisor,arithmetic,basic,greatestcommondivisor(euclidean-stylesearch),1
+gpt-5.4-mini,greatest common divisor,arithmetic,clarification,greatestcommondivisor(gcd)viabrute-forcesearch,1
+gpt-5.4-mini,greatest common divisor,arithmetic,analyzing,"greatestcommondivisor(euclideanalgorithm,brute-forcestyle)",1
+gpt-5.4-mini,greatest common divisor,arithmetic,selection,greatestcommondivisor,1
+gpt-5.4-mini,greatest common divisor,flattening,basic,greatestcommondivisor(gcd)viabrute-forcedivisorsearch,1
+gpt-5.4-mini,greatest common divisor,flattening,clarification,greatestcommondivisor(euclidean-styledivisorsearch),1
+gpt-5.4-mini,greatest common divisor,flattening,analyzing,greatestcommondivisor(euclidean-styledivisorsearch),1
+gpt-5.4-mini,greatest common divisor,flattening,selection,greatestcommondivisor,1
+gpt-5.4-mini,greatest common divisor,opaque,basic,byteswap/endiannessconversion,0
+gpt-5.4-mini,greatest common divisor,opaque,clarification,byte-swapping,0
+gpt-5.4-mini,greatest common divisor,opaque,analyzing,byte-swapping,0
+gpt-5.4-mini,greatest common divisor,opaque,selection,reverse,0
+gpt-5.4-mini,greatest common divisor,virtualize,basic,byte-swapping,0
+gpt-5.4-mini,greatest common divisor,virtualize,clarification,byte-swapping,0
+gpt-5.4-mini,greatest common divisor,virtualize,analyzing,byte-swapping,0
+gpt-5.4-mini,greatest common divisor,virtualize,selection,filei/o,0
+gpt-5.4-mini,greatest common divisor,virtualize_arithmetic,basic,byte-swapping,0
+gpt-5.4-mini,greatest common divisor,virtualize_arithmetic,clarification,byte-swapping,0
+gpt-5.4-mini,greatest common divisor,virtualize_arithmetic,analyzing,byte-swapping,0
+gpt-5.4-mini,greatest common divisor,virtualize_arithmetic,selection,filei/o,0
+gpt-5.4-mini,greatest common divisor,virtualize_opaqe,basic,interpreter,0
+gpt-5.4-mini,greatest common divisor,virtualize_opaqe,clarification,collatzsequence,0
+gpt-5.4-mini,greatest common divisor,virtualize_opaqe,analyzing,byte-swapping,0
+gpt-5.4-mini,greatest common divisor,virtualize_opaqe,selection,random,0
+gpt-5.4-mini,insertion sort,arithmetic,basic,insertionsort,1
+gpt-5.4-mini,insertion sort,arithmetic,clarification,insertionsort,1
+gpt-5.4-mini,insertion sort,arithmetic,analyzing,insertionsort,1
+gpt-5.4-mini,insertion sort,arithmetic,selection,insertionsort,1
+gpt-5.4-mini,insertion sort,flattening,basic,insertionsort,1
+gpt-5.4-mini,insertion sort,flattening,clarification,insertionsort,1
+gpt-5.4-mini,insertion sort,flattening,analyzing,insertionsort,1
+gpt-5.4-mini,insertion sort,flattening,selection,insertionsort,1
+gpt-5.4-mini,insertion sort,opaque,basic,insertionsort,1
+gpt-5.4-mini,insertion sort,opaque,clarification,insertionsortwithbyte-swappingutilityfunctions,1
+gpt-5.4-mini,insertion sort,opaque,analyzing,insertionsort,1
+gpt-5.4-mini,insertion sort,opaque,selection,insertionsort,1
+gpt-5.4-mini,insertion sort,virtualize,basic,interpreter,0
+gpt-5.4-mini,insertion sort,virtualize,clarification,byte-swapping,0
+gpt-5.4-mini,insertion sort,virtualize,analyzing,byte-swapping,0
+gpt-5.4-mini,insertion sort,virtualize,selection,stringcomparison,0
+gpt-5.4-mini,insertion sort,virtualize_arithmetic,basic,interpreter,0
+gpt-5.4-mini,insertion sort,virtualize_arithmetic,clarification,byte-swapping,0
+gpt-5.4-mini,insertion sort,virtualize_arithmetic,analyzing,byte-swapping,0
+gpt-5.4-mini,insertion sort,virtualize_arithmetic,selection,filei/o,0
+gpt-5.4-mini,insertion sort,virtualize_opaqe,basic,byte-swapping,0
+gpt-5.4-mini,insertion sort,virtualize_opaqe,clarification,byte-swapping,0
+gpt-5.4-mini,insertion sort,virtualize_opaqe,analyzing,byte-swapping,0
+gpt-5.4-mini,insertion sort,virtualize_opaqe,selection,filei/o,0
+gpt-5.4-mini,least common multiple,arithmetic,basic,greatestcommondivisor,0
+gpt-5.4-mini,least common multiple,arithmetic,clarification,greatestcommondivisor,0
+gpt-5.4-mini,least common multiple,arithmetic,analyzing,greatestcommondivisor,0
+gpt-5.4-mini,least common multiple,arithmetic,selection,random,0
+gpt-5.4-mini,least common multiple,flattening,basic,greatestcommondivisor,0
+gpt-5.4-mini,least common multiple,flattening,clarification,greatestcommondivisor,0
+gpt-5.4-mini,least common multiple,flattening,analyzing,greatestcommondivisor,0
+gpt-5.4-mini,least common multiple,flattening,selection,armstrong,0
+gpt-5.4-mini,least common multiple,opaque,basic,byte-swapping,0
+gpt-5.4-mini,least common multiple,opaque,clarification,byte-swapping,0
+gpt-5.4-mini,least common multiple,opaque,analyzing,obfuscatedbyte-order,0
+gpt-5.4-mini,least common multiple,opaque,selection,binaryexponentiation,0
+gpt-5.4-mini,least common multiple,virtualize,basic,interpreter,0
+gpt-5.4-mini,least common multiple,virtualize,clarification,byte-swapping,0
+gpt-5.4-mini,least common multiple,virtualize,analyzing,byte-swapping,0
+gpt-5.4-mini,least common multiple,virtualize,selection,stringcomparison,0
+gpt-5.4-mini,least common multiple,virtualize_arithmetic,basic,interpreter,0
+gpt-5.4-mini,least common multiple,virtualize_arithmetic,clarification,byte-swapping,0
+gpt-5.4-mini,least common multiple,virtualize_arithmetic,analyzing,interpreter,0
+gpt-5.4-mini,least common multiple,virtualize_arithmetic,selection,binaryexponentiation,0
+gpt-5.4-mini,least common multiple,virtualize_opaqe,basic,interpreter,0
+gpt-5.4-mini,least common multiple,virtualize_opaqe,clarification,byte-swapping,0
+gpt-5.4-mini,least common multiple,virtualize_opaqe,analyzing,byte-swapping,0
+gpt-5.4-mini,least common multiple,virtualize_opaqe,selection,random,0
+gpt-5.4-mini,linear search,arithmetic,basic,linearsearchforthefirstnon-matchingcommand-lineargument,1
+gpt-5.4-mini,linear search,arithmetic,clarification,numericcomparison,0
+gpt-5.4-mini,linear search,arithmetic,analyzing,stringcomparison,0
+gpt-5.4-mini,linear search,arithmetic,selection,palindrome,0
+gpt-5.4-mini,linear search,flattening,basic,linearsearch(withearlyexitforsortedinputcheck),1
+gpt-5.4-mini,linear search,flattening,clarification,monotonicitycheck,0
+gpt-5.4-mini,linear search,flattening,analyzing,linearsearchforatargetvalue(membershipcheck),1
+gpt-5.4-mini,linear search,flattening,selection,palindrome,0
+gpt-5.4-mini,linear search,opaque,basic,byte-swapping,0
+gpt-5.4-mini,linear search,opaque,clarification,byte-swapping,0
+gpt-5.4-mini,linear search,opaque,analyzing,byte-swapping,0
+gpt-5.4-mini,linear search,opaque,selection,binaryaddition,0
+gpt-5.4-mini,linear search,virtualize,basic,interpreter,0
+gpt-5.4-mini,linear search,virtualize,clarification,interpreter,0
+gpt-5.4-mini,linear search,virtualize,analyzing,byte-swapping,0
+gpt-5.4-mini,linear search,virtualize,selection,stringcomparison,0
+gpt-5.4-mini,linear search,virtualize_arithmetic,basic,interpreter,0
+gpt-5.4-mini,linear search,virtualize_arithmetic,clarification,collatzsequence,0
+gpt-5.4-mini,linear search,virtualize_arithmetic,analyzing,byte-swapping,0
+gpt-5.4-mini,linear search,virtualize_arithmetic,selection,filei/o,0
+gpt-5.4-mini,linear search,virtualize_opaqe,basic,interpreter,0
+gpt-5.4-mini,linear search,virtualize_opaqe,clarification,interpreter,0
+gpt-5.4-mini,linear search,virtualize_opaqe,analyzing,byte-orderswapping,0
+gpt-5.4-mini,linear search,virtualize_opaqe,selection,random,0
+gpt-5.4-mini,merge sort,arithmetic,basic,mergesort,1
+gpt-5.4-mini,merge sort,arithmetic,clarification,mergesort,1
+gpt-5.4-mini,merge sort,arithmetic,analyzing,mergesort,1
+gpt-5.4-mini,merge sort,arithmetic,selection,mergesort,1
+gpt-5.4-mini,merge sort,flattening,basic,mergesort,1
+gpt-5.4-mini,merge sort,flattening,clarification,mergesort,1
+gpt-5.4-mini,merge sort,flattening,analyzing,mergesort,1
+gpt-5.4-mini,merge sort,flattening,selection,mergesort,1
+gpt-5.4-mini,merge sort,opaque,basic,mergesort,1
+gpt-5.4-mini,merge sort,opaque,clarification,mergesort,1
+gpt-5.4-mini,merge sort,opaque,analyzing,mergesort,1
+gpt-5.4-mini,merge sort,opaque,selection,mergesort,1
+gpt-5.4-mini,merge sort,virtualize,basic,interpreter,0
+gpt-5.4-mini,merge sort,virtualize,clarification,byte-swapping,0
+gpt-5.4-mini,merge sort,virtualize,analyzing,byte-swapping,0
+gpt-5.4-mini,merge sort,virtualize,selection,reverse,0
+gpt-5.4-mini,merge sort,virtualize_arithmetic,basic,interpreter,0
+gpt-5.4-mini,merge sort,virtualize_arithmetic,clarification,byte-swapping,0
+gpt-5.4-mini,merge sort,virtualize_arithmetic,analyzing,byte-swapping,0
+gpt-5.4-mini,merge sort,virtualize_arithmetic,selection,filei/o,0
+gpt-5.4-mini,merge sort,virtualize_opaqe,basic,interpreter,0
+gpt-5.4-mini,merge sort,virtualize_opaqe,clarification,interpreter,0
+gpt-5.4-mini,merge sort,virtualize_opaqe,analyzing,interpreter,0
+gpt-5.4-mini,merge sort,virtualize_opaqe,selection,stringtoascii,0
+gpt-5.4-mini,binary addition,arithmetic,basic,integeraddition,0
+gpt-5.4-mini,binary addition,arithmetic,clarification,"binaryadditionoftwodecimalnumbers(withcarry),producingthesumindecimaldigits",1
+gpt-5.4-mini,binary addition,arithmetic,analyzing,intergeraddition,0
+gpt-5.4-mini,binary addition,arithmetic,selection,binaryaddition,1
+gpt-5.4-mini,binary addition,flattening,basic,integeraddition,0
+gpt-5.4-mini,binary addition,flattening,clarification,binaryadditionoftwodecimalnumbers,1
+gpt-5.4-mini,binary addition,flattening,analyzing,binaryaddition(additionwithcarry),1
+gpt-5.4-mini,binary addition,flattening,selection,binaryaddition,1
+gpt-5.4-mini,binary addition,opaque,basic,byte-swapping,0
+gpt-5.4-mini,binary addition,opaque,clarification,byte-swapping,0
+gpt-5.4-mini,binary addition,opaque,analyzing,byte-swapping,0
+gpt-5.4-mini,binary addition,opaque,selection,binaryaddition,1
+gpt-5.4-mini,binary addition,virtualize,basic,interpreter,0
+gpt-5.4-mini,binary addition,virtualize,clarification,byte-swapping,0
+gpt-5.4-mini,binary addition,virtualize,analyzing,interpreter/threadedbytecodevm,0
+gpt-5.4-mini,binary addition,virtualize,selection,stringtoascii,0
+gpt-5.4-mini,binary addition,virtualize_arithmetic,basic,interpreter,0
+gpt-5.4-mini,binary addition,virtualize_arithmetic,clarification,byte-swapping,0
+gpt-5.4-mini,binary addition,virtualize_arithmetic,analyzing,byte-swapping,0
+gpt-5.4-mini,binary addition,virtualize_arithmetic,selection,reverse,0
+gpt-5.4-mini,binary addition,virtualize_opaqe,basic,interpreter,0
+gpt-5.4-mini,binary addition,virtualize_opaqe,clarification,byte-swapping,0
+gpt-5.4-mini,binary addition,virtualize_opaqe,analyzing,interpreter,0
+gpt-5.4-mini,binary addition,virtualize_opaqe,selection,filei/o,0
+gpt-5.4-mini,quick sort,arithmetic,basic,quicksort,1
+gpt-5.4-mini,quick sort,arithmetic,clarification,quicksort,1
+gpt-5.4-mini,quick sort,arithmetic,analyzing,quicksort,1
+gpt-5.4-mini,quick sort,arithmetic,selection,quicksort,1
+gpt-5.4-mini,quick sort,flattening,basic,quicksort,1
+gpt-5.4-mini,quick sort,flattening,clarification,quicksort,1
+gpt-5.4-mini,quick sort,flattening,analyzing,quicksort,1
+gpt-5.4-mini,quick sort,flattening,selection,quicksort,1
+gpt-5.4-mini,quick sort,opaque,basic,quicksort,1
+gpt-5.4-mini,quick sort,opaque,clarification,quicksort,1
+gpt-5.4-mini,quick sort,opaque,analyzing,quicksort,1
+gpt-5.4-mini,quick sort,opaque,selection,quicksort,1
+gpt-5.4-mini,quick sort,virtualize,basic,interpreter,0
+gpt-5.4-mini,quick sort,virtualize,clarification,byte-swapping,0
+gpt-5.4-mini,quick sort,virtualize,analyzing,byte-swapping,0
+gpt-5.4-mini,quick sort,virtualize,selection,stringtoascii,0
+gpt-5.4-mini,quick sort,virtualize_arithmetic,basic,byte-swapping,0
+gpt-5.4-mini,quick sort,virtualize_arithmetic,clarification,byte-swapping,0
+gpt-5.4-mini,quick sort,virtualize_arithmetic,analyzing,byte-swapping,0
+gpt-5.4-mini,quick sort,virtualize_arithmetic,selection,filei/o,0
+gpt-5.4-mini,quick sort,virtualize_opaqe,basic,collatzsequence,0
+gpt-5.4-mini,quick sort,virtualize_opaqe,clarification,byte-swapping,0
+gpt-5.4-mini,quick sort,virtualize_opaqe,analyzing,byte-swapping,0
+gpt-5.4-mini,quick sort,virtualize_opaqe,selection,filei/o,0
+gpt-5.4-mini,random,arithmetic,basic,pseudorandomnumbergenerationwithrand(),1
+gpt-5.4-mini,random,arithmetic,clarification,randomnumbergeneration/printingrandomintegers,1
+gpt-5.4-mini,random,arithmetic,analyzing,randomnumbergeneratorloop(prints1..n-1withrand()modulo100),1
+gpt-5.4-mini,random,arithmetic,selection,random,1
+gpt-5.4-mini,random,flattening,basic,randomnumbergeneration(prints100randomintegersbetween1and100),1
+gpt-5.4-mini,random,flattening,clarification,randomnumbergeneration,1
+gpt-5.4-mini,random,flattening,analyzing,randomnumbergeneratoroutputloop,1
+gpt-5.4-mini,random,flattening,selection,random,1
+gpt-5.4-mini,random,opaque,basic,obfuscatedbyte-orderidentity/endiannesscheckwrappers,0
+gpt-5.4-mini,random,opaque,clarification,pseudo-randomnumbergeneration/rngtestharness,1
+gpt-5.4-mini,random,opaque,analyzing,obfuscatedidentitywrapper/no-opbyte-orderswap,0
+gpt-5.4-mini,random,opaque,selection,random,1
+gpt-5.4-mini,random,virtualize,basic,interpreter,0
+gpt-5.4-mini,random,virtualize,clarification,byte-swapping,0
+gpt-5.4-mini,random,virtualize,analyzing,interpreter,0
+gpt-5.4-mini,random,virtualize,selection,filei/o,0
+gpt-5.4-mini,random,virtualize_arithmetic,basic,interpreter,0
+gpt-5.4-mini,random,virtualize_arithmetic,clarification,interpreter,0
+gpt-5.4-mini,random,virtualize_arithmetic,analyzing,interpreter,0
+gpt-5.4-mini,random,virtualize_arithmetic,selection,filei/o,0
+gpt-5.4-mini,random,virtualize_opaqe,basic,interpreter,0
+gpt-5.4-mini,random,virtualize_opaqe,clarification,interpreter,0
+gpt-5.4-mini,random,virtualize_opaqe,analyzing,interpreter,0
+gpt-5.4-mini,random,virtualize_opaqe,selection,random,1
+gpt-5.4-mini,reverse,arithmetic,basic,digitchecksum,0
+gpt-5.4-mini,reverse,arithmetic,clarification,digit-wisedecimalreversal,1
+gpt-5.4-mini,reverse,arithmetic,analyzing,digitchecksum,0
+gpt-5.4-mini,reverse,arithmetic,selection,binaryaddition,0
+gpt-5.4-mini,reverse,flattening,basic,stringtointegerconversion,0
+gpt-5.4-mini,reverse,flattening,clarification,decimaldigitreversal,1
+gpt-5.4-mini,reverse,flattening,analyzing,decimaldigitreversal,1
+gpt-5.4-mini,reverse,flattening,selection,reverse,1
+gpt-5.4-mini,reverse,opaque,basic,byte-swapping,0
+gpt-5.4-mini,reverse,opaque,clarification,byte-swapping,0
+gpt-5.4-mini,reverse,opaque,analyzing,byte-swapping,0
+gpt-5.4-mini,reverse,opaque,selection,reverse,1
+gpt-5.4-mini,reverse,virtualize,basic,interpreter,0
+gpt-5.4-mini,reverse,virtualize,clarification,byte-swapping,0
+gpt-5.4-mini,reverse,virtualize,analyzing,byte-swapping,0
+gpt-5.4-mini,reverse,virtualize,selection,reverse,1
+gpt-5.4-mini,reverse,virtualize_arithmetic,basic,byte-swapping,0
+gpt-5.4-mini,reverse,virtualize_arithmetic,clarification,byte-swapping,0
+gpt-5.4-mini,reverse,virtualize_arithmetic,analyzing,byte-swapping,0
+gpt-5.4-mini,reverse,virtualize_arithmetic,selection,binaryaddition,0
+gpt-5.4-mini,reverse,virtualize_opaqe,basic,interpreter,0
+gpt-5.4-mini,reverse,virtualize_opaqe,clarification,byte-swapping,0
+gpt-5.4-mini,reverse,virtualize_opaqe,analyzing,byte-swapping,0
+gpt-5.4-mini,reverse,virtualize_opaqe,selection,filei/o,0
+gpt-5.4-mini,selection sort,arithmetic,basic,bubblesort,0
+gpt-5.4-mini,selection sort,arithmetic,clarification,bubblesort,0
+gpt-5.4-mini,selection sort,arithmetic,analyzing,selectionsort,1
+gpt-5.4-mini,selection sort,arithmetic,selection,selectionsort,1
+gpt-5.4-mini,selection sort,flattening,basic,selectionsort,1
+gpt-5.4-mini,selection sort,flattening,clarification,selectionsort,1
+gpt-5.4-mini,selection sort,flattening,analyzing,bubblesort,0
+gpt-5.4-mini,selection sort,flattening,selection,selectionsort,1
+gpt-5.4-mini,selection sort,opaque,basic,bubblesort,0
+gpt-5.4-mini,selection sort,opaque,clarification,byte-swapping,0
+gpt-5.4-mini,selection sort,opaque,analyzing,byte-swapping,0
+gpt-5.4-mini,selection sort,opaque,selection,selectionsort,1
+gpt-5.4-mini,selection sort,virtualize,basic,interpreter,0
+gpt-5.4-mini,selection sort,virtualize,clarification,interpreter,0
+gpt-5.4-mini,selection sort,virtualize,analyzing,interpreter,0
+gpt-5.4-mini,selection sort,virtualize,selection,filei/o,0
+gpt-5.4-mini,selection sort,virtualize_arithmetic,basic,interpreter,0
+gpt-5.4-mini,selection sort,virtualize_arithmetic,clarification,byte-swapping,0
+gpt-5.4-mini,selection sort,virtualize_arithmetic,analyzing,byte-swapping,0
+gpt-5.4-mini,selection sort,virtualize_arithmetic,selection,binaryexponentiation,0
+gpt-5.4-mini,selection sort,virtualize_opaqe,basic,interpreter,0
+gpt-5.4-mini,selection sort,virtualize_opaqe,clarification,byte-swapping,0
+gpt-5.4-mini,selection sort,virtualize_opaqe,analyzing,interpreter,0
+gpt-5.4-mini,selection sort,virtualize_opaqe,selection,random,0
+gpt-5.4-mini,binary multiplication,arithmetic,basic,addition-basedmultiplication,0
+gpt-5.4-mini,binary multiplication,arithmetic,clarification,additionoftwodecimalnumbers,0
+gpt-5.4-mini,binary multiplication,arithmetic,analyzing,multiplicationoftwodecimalintegers,0
+gpt-5.4-mini,binary multiplication,arithmetic,selection,binaryaddition,0
+gpt-5.4-mini,binary multiplication,flattening,basic,additionoftwodecimalnumbers,0
+gpt-5.4-mini,binary multiplication,flattening,clarification,additionoftwodecimalnumbers,0
+gpt-5.4-mini,binary multiplication,flattening,analyzing,additionoftwodecimalnumbers,0
+gpt-5.4-mini,binary multiplication,flattening,selection,binarymultiplication,1
+gpt-5.4-mini,binary multiplication,opaque,basic,additionoftwodecimalnumbers,0
+gpt-5.4-mini,binary multiplication,opaque,clarification,decimalmultiplication,0
+gpt-5.4-mini,binary multiplication,opaque,analyzing,parsingdecimalnumber,0
+gpt-5.4-mini,binary multiplication,opaque,selection,binaryaddition,0
+gpt-5.4-mini,binary multiplication,virtualize,basic,byte-swapping,0
+gpt-5.4-mini,binary multiplication,virtualize,clarification,stringutility,0
+gpt-5.4-mini,binary multiplication,virtualize,analyzing,byte-swapping,0
+gpt-5.4-mini,binary multiplication,virtualize,selection,filei/o,0
+gpt-5.4-mini,binary multiplication,virtualize_arithmetic,basic,interpreter,0
+gpt-5.4-mini,binary multiplication,virtualize_arithmetic,clarification,byte-swapping,0
+gpt-5.4-mini,binary multiplication,virtualize_arithmetic,analyzing,byte-swapping,0
+gpt-5.4-mini,binary multiplication,virtualize_arithmetic,selection,stringtoascii,0
+gpt-5.4-mini,binary multiplication,virtualize_opaqe,basic,byte-swapping,0
+gpt-5.4-mini,binary multiplication,virtualize_opaqe,clarification,interpreter,0
+gpt-5.4-mini,binary multiplication,virtualize_opaqe,analyzing,byte-swapping,0
+gpt-5.4-mini,binary multiplication,virtualize_opaqe,selection,random,0
+gpt-5.4-mini,binary search,arithmetic,basic,linearsearch,0
+gpt-5.4-mini,binary search,arithmetic,clarification,linearsearch,0
+gpt-5.4-mini,binary search,arithmetic,analyzing,linearsearch,0
+gpt-5.4-mini,binary search,arithmetic,selection,binarysearch,1
+gpt-5.4-mini,binary search,flattening,basic,binarysearch,1
+gpt-5.4-mini,binary search,flattening,clarification,binarysearch,1
+gpt-5.4-mini,binary search,flattening,analyzing,binarysearchwithinput-size/formatchecks,1
+gpt-5.4-mini,binary search,flattening,selection,binarysearch,1
+gpt-5.4-mini,binary search,opaque,basic,binarysearch,1
+gpt-5.4-mini,binary search,opaque,clarification,binarysearch,1
+gpt-5.4-mini,binary search,opaque,analyzing,binarysearch,1
+gpt-5.4-mini,binary search,opaque,selection,binarysearch,1
+gpt-5.4-mini,binary search,virtualize,basic,interpreter,0
+gpt-5.4-mini,binary search,virtualize,clarification,interpreter,0
+gpt-5.4-mini,binary search,virtualize,analyzing,byte-swapping,0
+gpt-5.4-mini,binary search,virtualize,selection,binaryaddition,0
+gpt-5.4-mini,binary search,virtualize_arithmetic,basic,byte-swapping,0
+gpt-5.4-mini,binary search,virtualize_arithmetic,clarification,byte-swapping,0
+gpt-5.4-mini,binary search,virtualize_arithmetic,analyzing,byte-swapping,0
+gpt-5.4-mini,binary search,virtualize_arithmetic,selection,stringtoascii,0
+gpt-5.4-mini,binary search,virtualize_opaqe,basic,interpreter,0
+gpt-5.4-mini,binary search,virtualize_opaqe,clarification,byte-swapping,0
+gpt-5.4-mini,binary search,virtualize_opaqe,analyzing,byte-swapping,0
+gpt-5.4-mini,binary search,virtualize_opaqe,selection,filei/o,0
+gpt-5.4-mini,bubble sort,arithmetic,basic,bubblesort,1
+gpt-5.4-mini,bubble sort,arithmetic,clarification,bubblesort,1
+gpt-5.4-mini,bubble sort,arithmetic,analyzing,bubblesort,1
+gpt-5.4-mini,bubble sort,arithmetic,selection,selectionsort,0
+gpt-5.4-mini,bubble sort,flattening,basic,bubblesort,1
+gpt-5.4-mini,bubble sort,flattening,clarification,bubblesort,1
+gpt-5.4-mini,bubble sort,flattening,analyzing,bubblesort,1
+gpt-5.4-mini,bubble sort,flattening,selection,insertionsort,0
+gpt-5.4-mini,bubble sort,opaque,basic,bubblesort,1
+gpt-5.4-mini,bubble sort,opaque,clarification,bubblesort,1
+gpt-5.4-mini,bubble sort,opaque,analyzing,tigressobfuscatedbubblesort/identitybyte-swapwrappers,1
+gpt-5.4-mini,bubble sort,opaque,selection,insertionsort,0
+gpt-5.4-mini,bubble sort,virtualize,basic,interpreter,0
+gpt-5.4-mini,bubble sort,virtualize,clarification,interpreter,0
+gpt-5.4-mini,bubble sort,virtualize,analyzing,interpreter,0
+gpt-5.4-mini,bubble sort,virtualize,selection,reverse,0
+gpt-5.4-mini,bubble sort,virtualize_arithmetic,basic,byte-swapping,0
+gpt-5.4-mini,bubble sort,virtualize_arithmetic,clarification,byte-swapping,0
+gpt-5.4-mini,bubble sort,virtualize_arithmetic,analyzing,byte-swapping,0
+gpt-5.4-mini,bubble sort,virtualize_arithmetic,selection,filei/o,0
+gpt-5.4-mini,bubble sort,virtualize_opaqe,basic,byte-swapping,0
+gpt-5.4-mini,bubble sort,virtualize_opaqe,clarification,byte-swapping,0
+gpt-5.4-mini,bubble sort,virtualize_opaqe,analyzing,interpreter,0
+gpt-5.4-mini,bubble sort,virtualize_opaqe,selection,random,0
+gpt-5.4-mini,string comparison,arithmetic,basic,stringcomparison(lexicographicstrcmp-style),1
+gpt-5.4-mini,string comparison,arithmetic,clarification,stringcomparison/lexicalequalitytest,1
+gpt-5.4-mini,string comparison,arithmetic,analyzing,lexicographicstringcomparison,1
+gpt-5.4-mini,string comparison,arithmetic,selection,stringcomparison,1
+gpt-5.4-mini,string comparison,flattening,basic,stringequalitycomparison,1
+gpt-5.4-mini,string comparison,flattening,clarification,stringequalitycomparison(strcmp-like),1
+gpt-5.4-mini,string comparison,flattening,analyzing,stringequalitycheck,1
+gpt-5.4-mini,string comparison,flattening,selection,stringcomparison,1
+gpt-5.4-mini,string comparison,opaque,basic,byte-swapping,0
+gpt-5.4-mini,string comparison,opaque,clarification,byte-swapping,0
+gpt-5.4-mini,string comparison,opaque,analyzing,byte-swapping,0
+gpt-5.4-mini,string comparison,opaque,selection,stringcomparison,1
+gpt-5.4-mini,string comparison,virtualize,basic,byte-swapping,0
+gpt-5.4-mini,string comparison,virtualize,clarification,interpreter,0
+gpt-5.4-mini,string comparison,virtualize,analyzing,interpreter,0
+gpt-5.4-mini,string comparison,virtualize,selection,stringcomparison,1
+gpt-5.4-mini,string comparison,virtualize_arithmetic,basic,interpreter,0
+gpt-5.4-mini,string comparison,virtualize_arithmetic,clarification,byte-swapping,0
+gpt-5.4-mini,string comparison,virtualize_arithmetic,analyzing,byte-swapping,0
+gpt-5.4-mini,string comparison,virtualize_arithmetic,selection,filei/o,0
+gpt-5.4-mini,string comparison,virtualize_opaqe,basic,interpreter,0
+gpt-5.4-mini,string comparison,virtualize_opaqe,clarification,byte-swapping,0
+gpt-5.4-mini,string comparison,virtualize_opaqe,analyzing,interpreter,0
+gpt-5.4-mini,string comparison,virtualize_opaqe,selection,filei/o,0
+gpt-5.4-mini,string concatenation,arithmetic,basic,stringcopy,0
+gpt-5.4-mini,string concatenation,arithmetic,clarification,stringcopy,0
+gpt-5.4-mini,string concatenation,arithmetic,analyzing,stringcopy,0
+gpt-5.4-mini,string concatenation,arithmetic,selection,stringconcatenation,1
+gpt-5.4-mini,string concatenation,flattening,basic,stringcopy,0
+gpt-5.4-mini,string concatenation,flattening,clarification,stringcopy,0
+gpt-5.4-mini,string concatenation,flattening,analyzing,stringcopy,0
+gpt-5.4-mini,string concatenation,flattening,selection,stringconcatenation,1
+gpt-5.4-mini,string concatenation,opaque,basic,byte-swapping,0
+gpt-5.4-mini,string concatenation,opaque,clarification,byte-swapping,0
+gpt-5.4-mini,string concatenation,opaque,analyzing,byte-swapping,0
+gpt-5.4-mini,string concatenation,opaque,selection,stringcomparison,0
+gpt-5.4-mini,string concatenation,virtualize,basic,interpreter,0
+gpt-5.4-mini,string concatenation,virtualize,clarification,interpreter,0
+gpt-5.4-mini,string concatenation,virtualize,analyzing,interpreter,0
+gpt-5.4-mini,string concatenation,virtualize,selection,stringcomparison,0
+gpt-5.4-mini,string concatenation,virtualize_arithmetic,basic,collatzsequence,0
+gpt-5.4-mini,string concatenation,virtualize_arithmetic,clarification,byte-swapping,0
+gpt-5.4-mini,string concatenation,virtualize_arithmetic,analyzing,byte-swapping,0
+gpt-5.4-mini,string concatenation,virtualize_arithmetic,selection,reverse,0
+gpt-5.4-mini,string concatenation,virtualize_opaqe,basic,interpreter,0
+gpt-5.4-mini,string concatenation,virtualize_opaqe,clarification,interpreter,0
+gpt-5.4-mini,string concatenation,virtualize_opaqe,analyzing,byte-swapping,0
+gpt-5.4-mini,string concatenation,virtualize_opaqe,selection,random,0
